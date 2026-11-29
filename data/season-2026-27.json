@@ -5,7 +5,7 @@
     "nblId": 10110,
     "nblSlug": "srsni-photomate-pisek"
   },
-  "generatedAt": "2026-11-29T06:56:38.494Z",
+  "generatedAt": "2026-11-29T16:52:19.982Z",
   "source": "https://nbl.basketball/tym/srsni-photomate-pisek",
   "counts": {
     "total": 22,
@@ -1178,7 +1178,7 @@
     },
     {
       "nblMatchId": 544654,
-      "fibaMatchId": null,
+      "fibaMatchId": 2962233,
       "round": "19. kolo",
       "roundNum": 19,
       "phase": "Základní část",
@@ -1202,8 +1202,8 @@
       "quarters": null,
       "links": {
         "nbl": "https://nbl.basketball/zapas/544654",
-        "livestats": null,
-        "fibaData": null
+        "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2962233/",
+        "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2962233/data.json"
       }
     },
     {
