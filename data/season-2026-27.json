@@ -5,14 +5,14 @@
     "nblId": 10110,
     "nblSlug": "srsni-photomate-pisek"
   },
-  "generatedAt": "2026-12-02T11:57:33.994Z",
+  "generatedAt": "2026-12-03T14:54:38.670Z",
   "source": "https://nbl.basketball/tym/srsni-photomate-pisek",
   "counts": {
     "total": 22,
     "home": 11,
     "away": 11,
-    "final": 13,
-    "scheduled": 9
+    "final": 14,
+    "scheduled": 8
   },
   "fixtures": [
     {
@@ -1070,16 +1070,73 @@
       "away": "BK Opava",
       "opponent": "BK Opava",
       "venue": "home",
-      "status": "scheduled",
+      "status": "final",
       "score": {
-        "home": null,
-        "away": null,
-        "us": null,
-        "them": null,
-        "result": null,
-        "margin": null
+        "home": 105,
+        "away": 80,
+        "us": 105,
+        "them": 80,
+        "result": "W",
+        "margin": 25
       },
-      "quarters": null,
+      "quarters": {
+        "byPeriod": [
+          {
+            "home": 24,
+            "away": 13
+          },
+          {
+            "home": 29,
+            "away": 21
+          },
+          {
+            "home": 30,
+            "away": 26
+          },
+          {
+            "home": 22,
+            "away": 20
+          }
+        ],
+        "regulation": [
+          {
+            "home": 24,
+            "away": 13
+          },
+          {
+            "home": 29,
+            "away": 21
+          },
+          {
+            "home": 30,
+            "away": 26
+          },
+          {
+            "home": 22,
+            "away": 20
+          }
+        ],
+        "overtimes": [],
+        "otCount": 0,
+        "cumulative": [
+          {
+            "home": 24,
+            "away": 13
+          },
+          {
+            "home": 53,
+            "away": 34
+          },
+          {
+            "home": 83,
+            "away": 60
+          },
+          {
+            "home": 105,
+            "away": 80
+          }
+        ]
+      },
       "links": {
         "nbl": "https://nbl.basketball/zapas/544648",
         "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2952391/",
@@ -1208,7 +1265,7 @@
     },
     {
       "nblMatchId": 544660,
-      "fibaMatchId": null,
+      "fibaMatchId": 2963864,
       "round": "20. kolo",
       "roundNum": 20,
       "phase": "Základní část",
@@ -1232,8 +1289,8 @@
       "quarters": null,
       "links": {
         "nbl": "https://nbl.basketball/zapas/544660",
-        "livestats": null,
-        "fibaData": null
+        "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2963864/",
+        "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2963864/data.json"
       }
     },
     {
