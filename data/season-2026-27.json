@@ -5,14 +5,14 @@
     "nblId": 10110,
     "nblSlug": "srsni-photomate-pisek"
   },
-  "generatedAt": "2026-12-13T15:49:18.911Z",
+  "generatedAt": "2026-12-14T04:32:09.103Z",
   "source": "https://nbl.basketball/tym/srsni-photomate-pisek",
   "counts": {
     "total": 22,
     "home": 11,
     "away": 11,
-    "final": 15,
-    "scheduled": 7
+    "final": 16,
+    "scheduled": 6
   },
   "fixtures": [
     {
@@ -1244,16 +1244,73 @@
       "away": "USK Praha",
       "opponent": "USK Praha",
       "venue": "home",
-      "status": "scheduled",
+      "status": "final",
       "score": {
-        "home": null,
-        "away": null,
-        "us": null,
-        "them": null,
-        "result": null,
-        "margin": null
+        "home": 119,
+        "away": 114,
+        "us": 119,
+        "them": 114,
+        "result": "W",
+        "margin": 5
       },
-      "quarters": null,
+      "quarters": {
+        "byPeriod": [
+          {
+            "home": 33,
+            "away": 23
+          },
+          {
+            "home": 24,
+            "away": 29
+          },
+          {
+            "home": 33,
+            "away": 26
+          },
+          {
+            "home": 29,
+            "away": 36
+          }
+        ],
+        "regulation": [
+          {
+            "home": 33,
+            "away": 23
+          },
+          {
+            "home": 24,
+            "away": 29
+          },
+          {
+            "home": 33,
+            "away": 26
+          },
+          {
+            "home": 29,
+            "away": 36
+          }
+        ],
+        "overtimes": [],
+        "otCount": 0,
+        "cumulative": [
+          {
+            "home": 33,
+            "away": 23
+          },
+          {
+            "home": 57,
+            "away": 52
+          },
+          {
+            "home": 90,
+            "away": 78
+          },
+          {
+            "home": 119,
+            "away": 114
+          }
+        ]
+      },
       "links": {
         "nbl": "https://nbl.basketball/zapas/544636",
         "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2956213/",
