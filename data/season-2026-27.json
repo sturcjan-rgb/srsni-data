@@ -5,14 +5,14 @@
     "nblId": 10110,
     "nblSlug": "srsni-photomate-pisek"
   },
-  "generatedAt": "2026-12-19T17:49:37.472Z",
+  "generatedAt": "2026-12-19T21:06:27.937Z",
   "source": "https://nbl.basketball/tym/srsni-photomate-pisek",
   "counts": {
     "total": 22,
     "home": 11,
     "away": 11,
-    "final": 16,
-    "scheduled": 6
+    "final": 17,
+    "scheduled": 5
   },
   "fixtures": [
     {
@@ -1331,16 +1331,73 @@
       "away": "Sršni Photomate Písek",
       "opponent": "NH Ostrava",
       "venue": "away",
-      "status": "scheduled",
+      "status": "final",
       "score": {
-        "home": null,
-        "away": null,
-        "us": null,
-        "them": null,
-        "result": null,
-        "margin": null
+        "home": 93,
+        "away": 83,
+        "us": 83,
+        "them": 93,
+        "result": "L",
+        "margin": -10
       },
-      "quarters": null,
+      "quarters": {
+        "byPeriod": [
+          {
+            "home": 27,
+            "away": 22
+          },
+          {
+            "home": 20,
+            "away": 23
+          },
+          {
+            "home": 18,
+            "away": 23
+          },
+          {
+            "home": 28,
+            "away": 15
+          }
+        ],
+        "regulation": [
+          {
+            "home": 27,
+            "away": 22
+          },
+          {
+            "home": 20,
+            "away": 23
+          },
+          {
+            "home": 18,
+            "away": 23
+          },
+          {
+            "home": 28,
+            "away": 15
+          }
+        ],
+        "overtimes": [],
+        "otCount": 0,
+        "cumulative": [
+          {
+            "home": 27,
+            "away": 22
+          },
+          {
+            "home": 47,
+            "away": 45
+          },
+          {
+            "home": 65,
+            "away": 68
+          },
+          {
+            "home": 93,
+            "away": 83
+          }
+        ]
+      },
       "links": {
         "nbl": "https://nbl.basketball/zapas/544642",
         "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2959208/",
